@@ -1,0 +1,1 @@
+Sports Club Management System is a centralized web-based application concept that helps streamline club administration across four modules—User and Member Management, Team and Coach Management, Event and Registration Management, and Schedule and Results Management. 
